@@ -1,0 +1,81 @@
+#div0{
+    align-content: center;
+    margin-left: 33%;
+    margin-right: 30%;
+}
+ul{
+
+    display:flex;
+    justify-content: center;
+    list-style: none;
+    padding: 3px;
+    gap: 15px;
+    flex-direction: row-reverse;
+}
+#links{
+    text-decoration: none;
+}
+#title-img{
+    width: 100%;
+}
+#home{
+    background-color: rgb(34, 33, 33);
+    text-align: center;
+    color: white;
+    border-radius: 25px 25px 25px 25px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#links{
+    color: white;
+}
+a{
+    gap: 5px;
+    color: rgb(53, 71, 173);
+} 
+#div{
+    background-image: url(Senbosa.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px 20px 20px 20px ;
+    padding: 10px 0px 1px 10px ;
+    color: white;
+}
+#div2{
+}
+#div3{
+    float: left;
+    height: 400px;
+    width: 29.50%;
+    padding: 5px 5px 5px 5px;
+    margin: 6px;
+    padding-bottom: 30px;
+    box-sizing: content-box;
+    background-color: rgb(230 , 197 , 185);
+    background-size: fit-content;
+    border-radius: 25px 25px 25px 25px;
+    align-items: center;
+}
+#img3{
+    width: 100%;
+}
+#img-f{
+    float: left;
+    width: 20px;
+}
+
+
+@media screen  and (max-width:300px){
+    body{
+        width: 90%;
+    }
+    header{
+        
+        width: 90%;
+        position: fixed;
+        background-color: white;
+    }
+   
+
+} 
+    
